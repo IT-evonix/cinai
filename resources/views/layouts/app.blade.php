@@ -16,12 +16,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Anton Display -->
-    <!-- <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"> -->
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"> -->
     <!-- <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">  -->
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Add in <head> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <script>
     tailwind.config = {
         theme: {
@@ -37,8 +39,8 @@
                 },
                 fontFamily: {
                     sans: ['Inter', 'sans-serif'],
-                    // display: ['Anton', 'sans-serif'],
-                    display: ['Sora', 'sans-serif'],
+                    display: ['Anton', 'sans-serif'],
+                    // display: ['Sora', 'sans-serif'],
                 }
             }
         }
@@ -113,6 +115,10 @@
         height: 2px;
         background-color: #FAC624;
         transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nav-underline.active_url::after {
+        width: 100%;
     }
 
     .nav-underline:hover::after {
@@ -262,11 +268,36 @@
 
     @include('partials.footer')
 
+    
+
     <!-- GSAP -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="{{ asset('js/app.js') }}"></script>
+    <script>
+    // Initialize Swiper
+    const productSwiper01 = new Swiper('.product-swiper-01', {
+        loop: true,
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
+        effect: 'fade', // smooth fade between images
+        fadeEffect: {
+            crossFade: true
+        },
+        pagination: {
+            el: '.product-swiper-01-pagination',
+            clickable: true,
+        },
+        navigation: {
+            prevEl: '.product-swiper-01-prev',
+            nextEl: '.product-swiper-01-next',
+        },
+        speed: 700,
+    });
+    </script>
     @stack('scripts')
 </body>
 

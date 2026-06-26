@@ -8,14 +8,14 @@
             <div class="lg:col-span-9">
                 <div class="reveal-hidden">
                     <span
-                        class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-[#e1e1e1] mb-4 leading-none">
-                        <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                        class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none text-[#e1e1e1]">
+                        <span class="w-6 h-[4px] bg-accent inline-block"></span>
                         Technology Roadmap
                     </span>
                 </div>
                 <div class="reveal-hidden">
                     <h2
-                        class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-light tracking-tight leading-[1.05] text-[#ffffff] mb-6">
+                        class="text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-[#ffffff] mb-6">
                         Future <span class="italic text-accent">Ready.</span>
                     </h2>
                 </div>

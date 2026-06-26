@@ -3,15 +3,14 @@
         <!-- Header -->
         <div class="reveal-hidden mb-16">
             <span
-                class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-muted-foreground mb-4 leading-none">
-                <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none">
+                <span class="w-6 h-[4px] bg-accent inline-block"></span>
                 Industries Served
             </span>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end">
                 <h2
-                    class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-light tracking-tight leading-[1.05] text-foreground">
+                    class="text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-foreground">
                     Trusted Across
-                    <br />
                     <span class="italic text-accent">Key Industries.</span>
                 </h2>
                 <p class="text-muted-foreground text-base font-sans font-light leading-relaxed">
@@ -147,14 +146,14 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-5">
                     <span
-                        class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-muted-foreground mb-4 leading-none">
-                        <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                        class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none">
+                        <span class="w-6 h-[4px] bg-accent inline-block"></span>
                             Global Reach
                     </span>
                     <!-- <span
                         class="text-[10px] font-sans font-700 tracking-[0.4em] uppercase text-accent block mb-4">Global
                         Reach</span> -->
-                    <h3 class="font-display text-3xl font-ligh leading-tight mb-3">
+                    <h3 class="text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-foreground mb-3">
                         Exported to <span class="italic text-accent">4 Continents.</span>
                     </h3>
                     <p class="text-sm font-sans font-light leading-relaxed">

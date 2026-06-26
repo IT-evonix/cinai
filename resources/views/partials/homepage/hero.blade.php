@@ -30,8 +30,8 @@
 
                 <!-- Massive Headline -->
                 <div class="reveal-hidden">
-                    <h1 class="font-display font-light leading-[0.88] tracking-tight mb-6 italic">
-                        <span class="block text-[clamp(2.5rem,6vw,6rem)] text-white">
+                    <h1 class="font-display font-light leading-[0.88] tracking-[2px] mb-6 italic">
+                        <span class="block text-[clamp(2.5rem,6vw,6rem)] text-white leading-normal">
                             PRECISION
                         </span>
                         <span class="block text-[clamp(2.5rem,6vw,6rem)] text-outline-gold">
@@ -86,13 +86,13 @@
                     </div>
 
                     <!-- Floating stats -->
-                    <div class="absolute -bottom-6 -left-6 bg-accent p-6 w-40">
+                    <div class="absolute -bottom-6 -left-6 bg-accent p-6 w-40 tracking-[2px]">
                         <p class="font-display text-4xl font-semibold text-black leading-none mb-1">
                             <span class="counter" data-target="30">0</span><span>+</span>
                         </p>
                         <p class="text-[10px] font-sans font-700 tracking-[0.2em] uppercase text-black/70">Years Combined Experience</p>
                     </div>
-                    <div class="absolute -top-6 -right-6 bg-black border border-white/10 p-6 w-40">
+                    <div class="absolute -top-6 -right-6 bg-black border border-white/10 p-6 w-40 tracking-[2px]">
                         <p class="font-display text-4xl font-semibold text-accent leading-none mb-1">
                            <span class="counter" data-target="100">0</span><span>+</span>
                         </p>

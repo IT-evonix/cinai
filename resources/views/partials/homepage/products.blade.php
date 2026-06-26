@@ -3,13 +3,12 @@
         <!-- Header -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16 items-end">
             <div class="lg:col-span-7">
-                <span class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-muted-foreground mb-4 leading-none">
-                    <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                <span class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none">
+                    <span class="w-6 h-[4px] bg-accent inline-block"></span>
                     Products
                 </span>
-                <h2 class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-light tracking-tight leading-[1.05] text-foreground">
-                    Precision Components.
-                    <br />
+                <h2 class="text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-foreground">
+                    Precision Components
                     <span class="italic text-accent">Built to Perform.</span>
                 </h2>
             </div>

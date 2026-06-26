@@ -8,7 +8,7 @@
         @include('partials.products.hero')
         @include('partials.products.grid')
         @include('partials.products.capabilities')
-        @include('partials.products.cta')
+        <!-- @include('partials.products.cta') -->
     </main>
 @endsection
 
