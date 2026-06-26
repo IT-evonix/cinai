@@ -5,13 +5,13 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16 items-end">
             <div class="lg:col-span-7">
                 <span
-                    class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-muted-foreground mb-4 leading-none">
-                    <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                    class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none">
+                    <span class="w-6 h-[4px] bg-accent inline-block"></span>
                     Why Choose Us
                 </span>
                 <h2
-                    class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-light tracking-tight leading-[1.05] text-foreground">
-                    Engineering <span class="italic text-accent">Trust</span> <br> Delivering Precision.
+                    class="text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-foreground">
+                    Engineering <span class="italic text-accent">Trust</span> Delivering Precision.
                 </h2>
             </div>
             <div class="lg:col-span-5">

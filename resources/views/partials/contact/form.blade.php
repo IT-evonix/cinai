@@ -3,13 +3,12 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
             <!-- Left: Form -->
             <div class="lg:col-span-7">
-                <span class="inline-flex items-center gap-3 text-[11px] font-sans font-700 tracking-[0.4em] uppercase text-muted-foreground mb-6">
-                    <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                <span class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground leading-none mb-4">
+                    <span class="w-6 h-[4px] bg-accent inline-block"></span>
                     Send Enquiry
                 </span>
-                <h2 class="font-display text-[clamp(1.8rem,3vw,2.8rem)] font-light tracking-tight leading-tight text-foreground mb-10">
+                <h2 class="font-sans text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] text-foreground mb-10">
                     Tell us about your
-                    <br />
                     <span class="italic">requirements.</span>
                 </h2>
 

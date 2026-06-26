@@ -40,15 +40,15 @@
             <!-- Right: Content -->
             <div class="lg:col-span-6 lg:pl-8">
                 <div class="reveal-hidden">
-                    <span class="inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] font-sans font-700 tracking-[4px] uppercase text-muted-foreground mb-4 leading-none">
-                        <span class="w-6 h-[2px] bg-accent inline-block"></span>
+                    <span class="font-display inline-flex items-center gap-3 text-[clamp(1.7rem,2.8vw,2.8rem)] tracking-[2px] uppercase text-foreground mb-4 leading-none">
+                        <span class="w-6 h-[4px] bg-accent inline-block"></span>
                         About Us
                     </span>
                 </div>
 
                 <div class="reveal-hidden">
-                    <h2 class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-light tracking-tight leading-[1.05] mb-8 text-foreground">
-                        Built for <span class="italic text-accent">Engineering</span> <br> Excellence.
+                    <h2 class="font-sans text-[clamp(1.35rem,2.5vw,1.9rem)] font-light tracking-[2px] leading-[1.2] mb-8 text-foreground">
+                        Built for <span class="italic text-accent">Engineering</span> Excellence.
                     </h2>
                 </div>
 
@@ -79,7 +79,7 @@
                         </div>
                     @endforeach -->
                     <div class="p-6 text-center border-r border-border">
-                        <p class="font-display text-3xl font-semibold text-foreground mb-1">
+                        <p class="font-display text-3xl font-semibold text-foreground mb-1 tracking-[2px]">
                             <span class="counter" data-target="30">0</span><span>+</span>
                         </p>
                         <p class="text-[10px] font-sans font-600 tracking-[0.2em] uppercase text-muted-foreground">
@@ -88,7 +88,7 @@
                     </div>
 
                     <div class="p-6 text-center border-r border-border">
-                        <p class="font-display text-3xl font-semibold text-foreground mb-1">
+                        <p class="font-display text-3xl font-semibold text-foreground mb-1 tracking-[2px]">
                             <span class="counter" data-target="100">0</span><span>+</span>
                         </p>
                         <p class="text-[10px] font-sans font-600 tracking-[0.2em] uppercase text-muted-foreground">
@@ -97,7 +97,7 @@
                     </div>
 
                     <div class="p-6 text-center border-r border-border">
-                        <p class="font-display text-3xl font-semibold text-foreground mb-1">
+                        <p class="font-display text-3xl font-semibold text-foreground mb-1 tracking-[2px]">
                             <span class="counter" data-target="6">0</span><span>+</span>
                         </p>
                         <p class="text-[10px] font-sans font-600 tracking-[0.2em] uppercase text-muted-foreground">
@@ -106,7 +106,7 @@
                     </div>
 
                     <div class="p-6 text-center">
-                        <p class="font-display text-3xl font-semibold text-foreground mb-1 counter" data-target="4">0</p>
+                        <p class="font-display text-3xl font-semibold text-foreground mb-1 counter tracking-[2px]" data-target="4">0</p>
                         <p class="text-[10px] font-sans font-600 tracking-[0.2em] uppercase text-muted-foreground">
                             Global Markets
                         </p>

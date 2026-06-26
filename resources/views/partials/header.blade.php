@@ -15,8 +15,9 @@
             @php
                 $navLinks = [
                     ['label' => 'Home', 'href' => '/homepage'],
-                    ['label' => 'About Us', 'href' => '#'],
-                    ['label' => 'Products', 'href' => '#'],
+                    ['label' => 'About Us', 'href' => '/about-us'],
+                    ['label' => 'Products', 'href' => '/products'],
+                    ['label' => 'Industries', 'href' => '#'],
                     ['label' => 'Contact', 'href' => '/contact'],
                 ];
                 $currentPath = Request::getPathInfo();
@@ -25,7 +26,7 @@
             @foreach($navLinks as $link)
                 <a 
                     href="{{ url($link['href']) }}" 
-                    class="nav-underline text-[12px] font-sans font-600 tracking-[0.15em] uppercase transition-colors duration-200 {{ $currentPath == $link['href'] ? 'text-foreground' : 'text-muted-foreground hover:text-foreground' }}"
+                    class="nav-underline text-[14px] font-sans font-600 tracking-[0.15em] uppercase transition-colors duration-200 {{ $currentPath == $link['href'] ? 'text-foreground active_url' : 'text-foreground hover:text-foreground' }}"
                 >
                     {{ $link['label'] }}
                 </a>

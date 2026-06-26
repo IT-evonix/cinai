@@ -72,7 +72,7 @@
                             <svg height="22" viewBox="0 0 176 176" width="22">
                                 <g id="Layer_2" data-name="Layer 2">
                                     <g id="linkedin">
-                                        <rect id="background" fill="#ffffff99" height="176" rx="24" width="176" />
+                                        <rect id="background" fill="#0077b5" height="176" rx="24" width="176" />
                                         <g id="icon" fill="#fff">
                                             <path d="m63.4 48a15 15 0 1 1 -15-15 15 15 0 0 1 15 15z" />
                                             <path
