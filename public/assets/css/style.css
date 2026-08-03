@@ -169,7 +169,7 @@
 
 .new_capability_listing {
     background-color: #ffffff;
-    transition:all 0.5s ease;
+    transition: all 0.5s ease;
 }
 
 .new_capability_listing:hover {
@@ -308,7 +308,7 @@
     display: grid;
 }
 
-.history_mainbox > * {
+.history_mainbox>* {
     grid-area: 1/1;
 }
 
@@ -448,12 +448,169 @@
 .new_capability_listing_detail {
     color: #6c757d;
 }
+
 /* About us page ends */
+/* Manufacturing capabilities page start */
+.man_capability_mainbox {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.man_capability_rightbox {
+    position: relative;
+}
+
+.man_capability_rightbox::after {
+    content: "";
+    position: absolute;
+    width: 98%;
+    height: 110%;
+    background-color: #FAC624;
+    right: -40px;
+    top: -5%;
+    z-index: 1;
+    transform: rotate(1.2deg);
+}
+
+.man_capability_rightbox img {
+    max-width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.man_capability_rightbox::before {
+    content: "";
+    position: absolute;
+    width: 155px;
+    height: 111px;
+    right: -44px;
+    top: -50px;
+    background-image: url('../images/capability/dots-block.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 2;
+}
+
+.man_capability_leftbox {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.man_capability_leftbox::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 73px;
+    right: -40px;
+    bottom: -20px;
+    background-image: url('../images/capability/dots.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 11;
+    transform: rotate(-1.2deg);
+    opacity: 0.8;
+}
+
+.man_capability_listing_mainbox {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.man_capability_listing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background-color: #fff;
+    border-bottom: 4px solid #FAC624;
+    align-items: center;
+}
+
+.man_capability_listing:nth-child(even) .man_capability_listing_content {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+.man_capability_listing:nth-child(even) .man_capability_listing_img {
+    grid-column: 2/3;
+}
+
+.man_capability_custom_listing {
+    display: grid;
+    grid-template-columns: 25px 1fr;
+    gap: 15px;
+}
+
+.man_capability_listing_content {
+    padding: 40px;
+}
+
+.man_capability_listing_heading {
+    font-size: 25px;
+    font-weight: 600;
+    color: #000000;
+    position: relative;
+    margin: 0px 0px 25px 0;
+    padding: 0 0 3px 0;
+}
+
+.man_capability_listing_heading::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #FAC624;
+}
+
+.man_capability_custom_listing_content {
+    color: #6c757d;
+    line-height: 1.625;
+    font-weight: 300;
+    font-size: 16px;
+    font-family: Inter, sans-serif;
+}
+
+.man_capability_custom_listing:not(:last-child) {
+    margin: 0 0 10px 0;
+}
+
+.man_capability_custom_listing_icon svg {
+    margin: 4px 0 0 0;
+}
+
+.man_capability_listing_img {
+    width: 100%;
+    height: 100%;
+}
+
+.man_capability_listing_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Manufacturing capabilities page ends */
 
 /*----------- Media Queries start -------------*/
-@media (max-width: 1400px) {}
+@media (max-width: 1400px) {
+    .my_tab {
+        font-size: 16px;
+    }
+}
 
-@media (max-width: 1199.98px) {}
+@media (max-width: 1199.98px) {
+    .man_capability_listing_content {
+        padding: 20px;
+    }
+}
 
 @media (max-width: 991.98px) {
     .new_capability_listing_box {

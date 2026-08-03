@@ -17,7 +17,7 @@
                     ['label' => 'Home', 'href' => '/homepage'],
                     ['label' => 'About Us', 'href' => '/about-us'],
                     ['label' => 'Products', 'href' => '/products'],
-                    ['label' => 'Industries', 'href' => '#'],
+                    ['label' => 'Capabilities', 'href' => '/manufacturing-capabilities'],
                     ['label' => 'Contact', 'href' => '/contact'],
                 ];
                 $currentPath = Request::getPathInfo();
